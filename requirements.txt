@@ -1,0 +1,12 @@
+# LangChain Core
+langchain
+langchain-core
+
+# Google Gemini (PaLM) Integration
+langchain-google-genai>=3.0.0
+
+# Environment Variable Management
+python-dotenv
+
+# streamlit for Prompt Apps
+streamlit
